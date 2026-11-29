@@ -4,7 +4,7 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Sat, 28 Nov 2026 20:31:54 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:28:30 -0500</lastBuildDate>
     
     <item>
       <title>11/29/2026 • 1:00 PM ET — NFL — Cincinnati Bengals vs New Orleans Saints</title>
@@ -518,7 +518,7 @@
     </item>
     <item>
       <title>12/02/2026 • 8:00 PM ET — MLS — Nashville SC vs FC Cincinnati</title>
-      <description>Date: 12/02/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: MLS | Event: FC Cincinnati at Nashville SC | Venue: GEODIS Park</description>
+      <description>Date: 12/02/2026 | Time: 8:00 PM ET | Status: Canceled | Sport: MLS | Event: FC Cincinnati at Nashville SC | Venue: GEODIS Park</description>
       <pubDate>Wed, 02 Dec 2026 20:00:00 -0500</pubDate>
       <guid isPermaLink="false">401933736</guid>
     </item>
@@ -901,16 +901,16 @@
       <guid isPermaLink="false">401909452</guid>
     </item>
     <item>
+      <title>12/05/2026 • 8:00 PM ET — College Football — UCLA Bruins vs Indiana Hoosiers</title>
+      <description>Date: 12/05/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Football | Event: Indiana Hoosiers at UCLA Bruins | Venue: Lucas Oil Stadium</description>
+      <pubDate>Sat, 05 Dec 2026 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401869534</guid>
+    </item>
+    <item>
       <title>12/05/2026 • 8:00 PM ET — College Football — UTSA Roadrunners vs North Texas Mean Green</title>
       <description>Date: 12/05/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Football | Event: North Texas Mean Green at UTSA Roadrunners | Venue: Alamodome</description>
       <pubDate>Sat, 05 Dec 2026 20:00:00 -0500</pubDate>
       <guid isPermaLink="false">401869532</guid>
-    </item>
-    <item>
-      <title>12/05/2026 • 8:00 PM ET — College Football — TBD vs TBD</title>
-      <description>Date: 12/05/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Football | Event: TBD at TBD | Venue: Lucas Oil Stadium</description>
-      <pubDate>Sat, 05 Dec 2026 20:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401869534</guid>
     </item>
     <item>
       <title>12/05/2026 • 8:00 PM ET — NHL — Minnesota Wild vs Philadelphia Flyers</title>
