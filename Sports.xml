@@ -4,11 +4,11 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Mon, 30 Nov 2026 03:51:10 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:00:35 -0500</lastBuildDate>
     
     <item>
       <title>11/30/2026 • 1:00 PM ET — NHL — Nashville Predators vs Ottawa Senators</title>
-      <description>Date: 11/30/2026 | Time: 1:00 PM ET | Status: Scheduled | Sport: NHL | Event: Ottawa Senators at Nashville Predators | Venue: Bridgestone Arena</description>
+      <description>Date: 11/30/2026 | Time: 1:00 PM ET | Status: Final | Sport: NHL | Event: Ottawa Senators at Nashville Predators | Venue: Bridgestone Arena</description>
       <pubDate>Mon, 30 Nov 2026 13:00:00 -0500</pubDate>
       <guid isPermaLink="false">401892825</guid>
     </item>
@@ -121,6 +121,12 @@
       <guid isPermaLink="false">401906854</guid>
     </item>
     <item>
+      <title>12/01/2026 • 7:00 PM ET — College Basketball — Missouri Tigers vs Pittsburgh Panthers</title>
+      <description>Date: 12/01/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Pittsburgh Panthers at Missouri Tigers | Venue: Mizzou Arena</description>
+      <pubDate>Tue, 01 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401909710</guid>
+    </item>
+    <item>
       <title>12/01/2026 • 7:00 PM ET — NHL — Detroit Red Wings vs Calgary Flames</title>
       <description>Date: 12/01/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Calgary Flames at Detroit Red Wings | Venue: Little Caesars Arena</description>
       <pubDate>Tue, 01 Dec 2026 19:00:00 -0500</pubDate>
@@ -211,6 +217,12 @@
       <guid isPermaLink="false">401909731</guid>
     </item>
     <item>
+      <title>12/01/2026 • 9:00 PM ET — College Basketball — Virginia Tech Hokies vs Ole Miss Rebels</title>
+      <description>Date: 12/01/2026 | Time: 9:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Ole Miss Rebels at Virginia Tech Hokies | Venue: Cassell Coliseum</description>
+      <pubDate>Tue, 01 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401920383</guid>
+    </item>
+    <item>
       <title>12/01/2026 • 9:30 PM ET — College Basketball — Florida Gators vs Duke Blue Devils</title>
       <description>Date: 12/01/2026 | Time: 9:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: Duke Blue Devils at Florida Gators | Venue: Tower Hill Arena</description>
       <pubDate>Tue, 01 Dec 2026 21:30:00 -0500</pubDate>
@@ -251,12 +263,6 @@
       <description>Date: 12/01/2026 | Time: 11:00 PM ET | Status: Scheduled | Sport: NBA | Event: Minnesota Timberwolves at Portland Trail Blazers | Venue: Moda Center</description>
       <pubDate>Tue, 01 Dec 2026 23:00:00 -0500</pubDate>
       <guid isPermaLink="false">401910074</guid>
-    </item>
-    <item>
-      <title>12/02/2026 • 12:00 PM ET — College Basketball — Memphis Tigers vs Jackson State Tigers</title>
-      <description>Date: 12/02/2026 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Jackson State Tigers at Memphis Tigers | Venue: FedExForum</description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401918989</guid>
     </item>
     <item>
       <title>12/02/2026 • 6:30 PM ET — College Basketball — Michigan State Spartans vs Minnesota Golden Gophers</title>
@@ -379,16 +385,16 @@
       <guid isPermaLink="false">401933736</guid>
     </item>
     <item>
-      <title>12/02/2026 • 8:00 PM ET — MLS — St. Louis CITY SC vs LAFC</title>
-      <description>Date: 12/02/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: MLS | Event: LAFC at St. Louis CITY SC | Venue: Energizer Park</description>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401933735</guid>
-    </item>
-    <item>
       <title>12/02/2026 • 8:30 PM ET — College Basketball — Nebraska Cornhuskers vs Ohio State Buckeyes</title>
       <description>Date: 12/02/2026 | Time: 8:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: Ohio State Buckeyes at Nebraska Cornhuskers | Venue: Pinnacle Bank Arena</description>
       <pubDate>Wed, 02 Dec 2026 20:30:00 -0500</pubDate>
       <guid isPermaLink="false">401921878</guid>
+    </item>
+    <item>
+      <title>12/02/2026 • 8:30 PM ET — MLS — St. Louis CITY SC vs LAFC</title>
+      <description>Date: 12/02/2026 | Time: 8:30 PM ET | Status: Scheduled | Sport: MLS | Event: LAFC at St. Louis CITY SC | Venue: Energizer Park</description>
+      <pubDate>Wed, 02 Dec 2026 20:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401933735</guid>
     </item>
     <item>
       <title>12/02/2026 • 9:00 PM ET — NBA — Phoenix Suns vs Sacramento Kings</title>
@@ -413,12 +419,6 @@
       <description>Date: 12/02/2026 | Time: 9:30 PM ET | Status: Scheduled | Sport: NHL | Event: Winnipeg Jets at Utah Mammoth | Venue: Delta Center</description>
       <pubDate>Wed, 02 Dec 2026 21:30:00 -0500</pubDate>
       <guid isPermaLink="false">401892842</guid>
-    </item>
-    <item>
-      <title>12/02/2026 • 10:00 PM ET — College Basketball — Gonzaga Bulldogs vs Eastern Oregon Mountaineers</title>
-      <description>Date: 12/02/2026 | Time: 10:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Eastern Oregon Mountaineers at Gonzaga Bulldogs | Venue: McCarthey Athletic Center</description>
-      <pubDate>Wed, 02 Dec 2026 22:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401929187</guid>
     </item>
     <item>
       <title>12/02/2026 • 10:00 PM ET — MLS — San Jose Earthquakes vs Houston Dynamo FC</title>
@@ -637,12 +637,6 @@
       <guid isPermaLink="false">401909745</guid>
     </item>
     <item>
-      <title>12/05/2026 • 12:00 PM ET — College Basketball — Baylor Bears vs Memphis Tigers</title>
-      <description>Date: 12/05/2026 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Memphis Tigers at Baylor Bears | Venue: Foster Pavilion</description>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401909754</guid>
-    </item>
-    <item>
       <title>12/05/2026 • 12:00 PM ET — College Basketball — Michigan Wolverines vs Louisville Cardinals</title>
       <description>Date: 12/05/2026 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Louisville Cardinals at Michigan Wolverines | Venue: Little Caesars Arena</description>
       <pubDate>Sat, 05 Dec 2026 12:00:00 -0500</pubDate>
@@ -685,6 +679,12 @@
       <guid isPermaLink="false">401925758</guid>
     </item>
     <item>
+      <title>12/05/2026 • 3:00 PM ET — College Basketball — Pittsburgh Panthers vs Tarleton State Texans</title>
+      <description>Date: 12/05/2026 | Time: 3:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Tarleton State Texans at Pittsburgh Panthers | Venue: Petersen Events Center</description>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401909711</guid>
+    </item>
+    <item>
       <title>12/05/2026 • 3:00 PM ET — NHL — Pittsburgh Penguins vs New Jersey Devils</title>
       <description>Date: 12/05/2026 | Time: 3:00 PM ET | Status: Scheduled | Sport: NHL | Event: New Jersey Devils at Pittsburgh Penguins | Venue: PPG Paints Arena</description>
       <pubDate>Sat, 05 Dec 2026 15:00:00 -0500</pubDate>
@@ -703,16 +703,16 @@
       <guid isPermaLink="false">401869545</guid>
     </item>
     <item>
-      <title>12/05/2026 • 4:00 PM ET — College Basketball — Oregon Ducks vs USC Trojans</title>
-      <description>Date: 12/05/2026 | Time: 4:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: USC Trojans at Oregon Ducks | Venue: Matthew Knight Arena</description>
-      <pubDate>Sat, 05 Dec 2026 16:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401921880</guid>
-    </item>
-    <item>
       <title>12/05/2026 • 4:00 PM ET — College Basketball — BYU Cougars vs Northwestern Wildcats</title>
       <description>Date: 12/05/2026 | Time: 4:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Northwestern Wildcats at BYU Cougars | Venue: Delta Center</description>
       <pubDate>Sat, 05 Dec 2026 16:00:00 -0500</pubDate>
       <guid isPermaLink="false">401920738</guid>
+    </item>
+    <item>
+      <title>12/05/2026 • 4:00 PM ET — College Basketball — Oregon Ducks vs USC Trojans</title>
+      <description>Date: 12/05/2026 | Time: 4:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: USC Trojans at Oregon Ducks | Venue: Matthew Knight Arena</description>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401921880</guid>
     </item>
     <item>
       <title>12/05/2026 • 5:00 PM ET — College Basketball — Miami Hurricanes vs Stetson Hatters</title>
@@ -1019,6 +1019,12 @@
       <description>Date: 12/07/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: NBA | Event: Golden State Warriors at New Orleans Pelicans | Venue: Smoothie King Center</description>
       <pubDate>Mon, 07 Dec 2026 20:00:00 -0500</pubDate>
       <guid isPermaLink="false">401937106</guid>
+    </item>
+    <item>
+      <title>12/07/2026 • 8:00 PM ET — College Basketball — Ole Miss Rebels vs William &amp; Mary Tribe</title>
+      <description>Date: 12/07/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: William &amp; Mary Tribe at Ole Miss Rebels | Venue: The Sandy and John Black Pavilion at Ole Miss</description>
+      <pubDate>Mon, 07 Dec 2026 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401918458</guid>
     </item>
     <item>
       <title>12/07/2026 • 8:15 PM ET — NFL — Seattle Seahawks vs Dallas Cowboys</title>
