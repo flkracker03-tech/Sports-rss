@@ -4,110 +4,8 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Thu, 03 Dec 2026 05:40:56 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:15:24 -0500</lastBuildDate>
     
-    <item>
-      <title>12/03/2026 • 6:00 PM ET — College Basketball — Indiana Hoosiers vs Western Illinois Leathernecks</title>
-      <description>Date: 12/03/2026 | Time: 6:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Western Illinois Leathernecks at Indiana Hoosiers | Venue: Simon Skjodt Assembly Hall</description>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401916292</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 7:00 PM ET — NHL — Toronto Maple Leafs vs Florida Panthers</title>
-      <description>Date: 12/03/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Florida Panthers at Toronto Maple Leafs | Venue: Scotiabank Arena</description>
-      <pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892843</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 7:00 PM ET — NHL — Ottawa Senators vs New Jersey Devils</title>
-      <description>Date: 12/03/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: New Jersey Devils at Ottawa Senators | Venue: Canadian Tire Centre</description>
-      <pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892844</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 7:00 PM ET — NHL — Detroit Red Wings vs Colorado Avalanche</title>
-      <description>Date: 12/03/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Colorado Avalanche at Detroit Red Wings | Venue: Little Caesars Arena</description>
-      <pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892845</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 7:00 PM ET — NHL — New York Rangers vs San Jose Sharks</title>
-      <description>Date: 12/03/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: San Jose Sharks at New York Rangers | Venue: Madison Square Garden</description>
-      <pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892846</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 7:00 PM ET — NHL — Carolina Hurricanes vs Columbus Blue Jackets</title>
-      <description>Date: 12/03/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Columbus Blue Jackets at Carolina Hurricanes | Venue: Lenovo Center</description>
-      <pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892848</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 7:30 PM ET — NBA — Miami Heat vs Washington Wizards</title>
-      <description>Date: 12/03/2026 | Time: 7:30 PM ET | Status: Scheduled | Sport: NBA | Event: Washington Wizards at Miami Heat | Venue: Kaseya Center</description>
-      <pubDate>Thu, 03 Dec 2026 19:30:00 -0500</pubDate>
-      <guid isPermaLink="false">401910086</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 7:30 PM ET — NHL — Philadelphia Flyers vs New York Islanders</title>
-      <description>Date: 12/03/2026 | Time: 7:30 PM ET | Status: Scheduled | Sport: NHL | Event: New York Islanders at Philadelphia Flyers | Venue: Xfinity Mobile Arena</description>
-      <pubDate>Thu, 03 Dec 2026 19:30:00 -0500</pubDate>
-      <guid isPermaLink="false">401892847</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 8:00 PM ET — NBA — Chicago Bulls vs Cleveland Cavaliers</title>
-      <description>Date: 12/03/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: NBA | Event: Cleveland Cavaliers at Chicago Bulls | Venue: United Center</description>
-      <pubDate>Thu, 03 Dec 2026 20:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401910087</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 8:00 PM ET — NHL — Nashville Predators vs Chicago Blackhawks</title>
-      <description>Date: 12/03/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: NHL | Event: Chicago Blackhawks at Nashville Predators | Venue: Bridgestone Arena</description>
-      <pubDate>Thu, 03 Dec 2026 20:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892849</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 8:00 PM ET — NHL — Calgary Flames vs Buffalo Sabres</title>
-      <description>Date: 12/03/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: NHL | Event: Buffalo Sabres at Calgary Flames | Venue: Scotiabank Saddledome</description>
-      <pubDate>Thu, 03 Dec 2026 20:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892850</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 8:00 PM ET — NHL — Edmonton Oilers vs Washington Capitals</title>
-      <description>Date: 12/03/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: NHL | Event: Washington Capitals at Edmonton Oilers | Venue: Rogers Place</description>
-      <pubDate>Thu, 03 Dec 2026 20:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892851</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 8:15 PM ET — NFL — Los Angeles Rams vs Kansas City Chiefs</title>
-      <description>Date: 12/03/2026 | Time: 8:15 PM ET | Status: Scheduled | Sport: NFL | Event: Kansas City Chiefs at Los Angeles Rams | Venue: SoFi Stadium</description>
-      <pubDate>Thu, 03 Dec 2026 20:15:00 -0500</pubDate>
-      <guid isPermaLink="false">401873096</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 10:00 PM ET — NBA — Portland Trail Blazers vs Utah Jazz</title>
-      <description>Date: 12/03/2026 | Time: 10:00 PM ET | Status: Scheduled | Sport: NBA | Event: Utah Jazz at Portland Trail Blazers | Venue: Moda Center</description>
-      <pubDate>Thu, 03 Dec 2026 22:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401910089</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 10:00 PM ET — NHL — Seattle Kraken vs Dallas Stars</title>
-      <description>Date: 12/03/2026 | Time: 10:00 PM ET | Status: Scheduled | Sport: NHL | Event: Dallas Stars at Seattle Kraken | Venue: Climate Pledge Arena</description>
-      <pubDate>Thu, 03 Dec 2026 22:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892852</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 10:00 PM ET — NHL — Vegas Golden Knights vs Utah Mammoth</title>
-      <description>Date: 12/03/2026 | Time: 10:00 PM ET | Status: Scheduled | Sport: NHL | Event: Utah Mammoth at Vegas Golden Knights | Venue: T-Mobile Arena</description>
-      <pubDate>Thu, 03 Dec 2026 22:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892853</guid>
-    </item>
-    <item>
-      <title>12/03/2026 • 10:00 PM ET — NHL — Los Angeles Kings vs Minnesota Wild</title>
-      <description>Date: 12/03/2026 | Time: 10:00 PM ET | Status: Scheduled | Sport: NHL | Event: Minnesota Wild at Los Angeles Kings | Venue: crypto.com Arena</description>
-      <pubDate>Thu, 03 Dec 2026 22:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892854</guid>
-    </item>
     <item>
       <title>12/04/2026 • 6:00 PM ET — College Football — Liberty Flames vs Jacksonville State Gamecocks</title>
       <description>Date: 12/04/2026 | Time: 6:00 PM ET | Status: Scheduled | Sport: College Football | Event: Jacksonville State Gamecocks at Liberty Flames | Venue: Williams Stadium (VA)</description>
@@ -1049,6 +947,42 @@
       <description>Date: 12/10/2026 | Time: 10:30 PM ET | Status: Scheduled | Sport: NBA | Event: Houston Rockets at LA Clippers | Venue: Intuit Dome</description>
       <pubDate>Thu, 10 Dec 2026 22:30:00 -0500</pubDate>
       <guid isPermaLink="false">401937117</guid>
+    </item>
+    <item>
+      <title>12/11/2026 • 12:00 AM ET — NBA — TBD vs TBD</title>
+      <description>Date: 12/11/2026 | Time: 12:00 AM ET | Status: Scheduled | Sport: NBA | Event: TBD at TBD | Venue: Hinkle Fieldhouse</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401909456</guid>
+    </item>
+    <item>
+      <title>12/11/2026 • 7:00 PM ET — NHL — Detroit Red Wings vs New York Rangers</title>
+      <description>Date: 12/11/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: New York Rangers at Detroit Red Wings | Venue: Little Caesars Arena</description>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401892905</guid>
+    </item>
+    <item>
+      <title>12/11/2026 • 7:00 PM ET — NHL — Philadelphia Flyers vs Calgary Flames</title>
+      <description>Date: 12/11/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Calgary Flames at Philadelphia Flyers | Venue: Xfinity Mobile Arena</description>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401892906</guid>
+    </item>
+    <item>
+      <title>12/11/2026 • 7:00 PM ET — NHL — Carolina Hurricanes vs New York Islanders</title>
+      <description>Date: 12/11/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: New York Islanders at Carolina Hurricanes | Venue: Lenovo Center</description>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401892907</guid>
+    </item>
+    <item>
+      <title>12/11/2026 • 8:00 PM ET — College Basketball — Purdue Boilermakers vs Tennessee Volunteers</title>
+      <description>Date: 12/11/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Tennessee Volunteers at Purdue Boilermakers | Venue: Mackey Arena</description>
+      <pubDate>Fri, 11 Dec 2026 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401906856</guid>
+    </item>
+    <item>
+      <title>12/11/2026 • 10:00 PM ET — NHL — San Jose Sharks vs Los Angeles Kings</title>
+      <description>Date: 12/11/2026 | Time: 10:00 PM ET | Status: Scheduled | Sport: NHL | Event: Los Angeles Kings at San Jose Sharks | Venue: SAP Center at San Jose</description>
+      <pubDate>Fri, 11 Dec 2026 22:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401892908</guid>
     </item>
   </channel>
 </rss>
