@@ -4,11 +4,11 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Fri, 04 Dec 2026 11:16:30 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:26:00 -0500</lastBuildDate>
     
     <item>
       <title>12/04/2026 • 6:00 PM ET — College Football — Liberty Flames vs Jacksonville State Gamecocks</title>
-      <description>Date: 12/04/2026 | Time: 6:00 PM ET | Status: Scheduled | Sport: College Football | Event: Jacksonville State Gamecocks at Liberty Flames | Venue: Williams Stadium (VA)</description>
+      <description>Date: 12/04/2026 | Time: 6:00 PM ET | Status: In Progress | Sport: College Football | Event: Jacksonville State Gamecocks at Liberty Flames | Venue: Williams Stadium (VA)</description>
       <pubDate>Fri, 04 Dec 2026 18:00:00 -0500</pubDate>
       <guid isPermaLink="false">401869535</guid>
     </item>
@@ -709,12 +709,6 @@
       <guid isPermaLink="false">401926205</guid>
     </item>
     <item>
-      <title>12/10/2026 • 6:30 PM ET — College Basketball — Bellarmine Knights vs Spalding Pelicans</title>
-      <description>Date: 12/10/2026 | Time: 6:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: Spalding Pelicans at Bellarmine Knights | Venue: Knights Hall</description>
-      <pubDate>Thu, 10 Dec 2026 18:30:00 -0500</pubDate>
-      <guid isPermaLink="false">401921110</guid>
-    </item>
-    <item>
       <title>12/10/2026 • 7:00 PM ET — NBA — Charlotte Hornets vs New York Knicks</title>
       <description>Date: 12/10/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NBA | Event: New York Knicks at Charlotte Hornets | Venue: Spectrum Center</description>
       <pubDate>Thu, 10 Dec 2026 19:00:00 -0500</pubDate>
@@ -737,6 +731,12 @@
       <description>Date: 12/10/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Long Beach State Beach at Illinois State Redbirds | Venue: CEFCU Arena</description>
       <pubDate>Thu, 10 Dec 2026 19:00:00 -0500</pubDate>
       <guid isPermaLink="false">401924269</guid>
+    </item>
+    <item>
+      <title>12/10/2026 • 7:00 PM ET — College Basketball — Bellarmine Knights vs Spalding Pelicans</title>
+      <description>Date: 12/10/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Spalding Pelicans at Bellarmine Knights | Venue: Knights Hall</description>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401921110</guid>
     </item>
     <item>
       <title>12/10/2026 • 7:00 PM ET — College Basketball — Coppin State Eagles vs Mount St. Mary's Mountaineers</title>
