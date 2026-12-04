@@ -4,7 +4,7 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Fri, 04 Dec 2026 02:15:24 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:16:30 -0500</lastBuildDate>
     
     <item>
       <title>12/04/2026 • 6:00 PM ET — College Football — Liberty Flames vs Jacksonville State Gamecocks</title>
@@ -949,12 +949,6 @@
       <guid isPermaLink="false">401937117</guid>
     </item>
     <item>
-      <title>12/11/2026 • 12:00 AM ET — NBA — TBD vs TBD</title>
-      <description>Date: 12/11/2026 | Time: 12:00 AM ET | Status: Scheduled | Sport: NBA | Event: TBD at TBD | Venue: Hinkle Fieldhouse</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401909456</guid>
-    </item>
-    <item>
       <title>12/11/2026 • 7:00 PM ET — NHL — Detroit Red Wings vs New York Rangers</title>
       <description>Date: 12/11/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: New York Rangers at Detroit Red Wings | Venue: Little Caesars Arena</description>
       <pubDate>Fri, 11 Dec 2026 19:00:00 -0500</pubDate>
@@ -971,6 +965,12 @@
       <description>Date: 12/11/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: New York Islanders at Carolina Hurricanes | Venue: Lenovo Center</description>
       <pubDate>Fri, 11 Dec 2026 19:00:00 -0500</pubDate>
       <guid isPermaLink="false">401892907</guid>
+    </item>
+    <item>
+      <title>12/11/2026 • 8:00 PM ET — NBA — TBD vs TBD</title>
+      <description>Date: 12/11/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: NBA | Event: TBD at TBD | Venue: Hinkle Fieldhouse</description>
+      <pubDate>Fri, 11 Dec 2026 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401909456</guid>
     </item>
     <item>
       <title>12/11/2026 • 8:00 PM ET — College Basketball — Purdue Boilermakers vs Tennessee Volunteers</title>
