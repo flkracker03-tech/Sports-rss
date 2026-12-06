@@ -4,7 +4,7 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Sat, 05 Dec 2026 21:48:21 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:27:49 -0500</lastBuildDate>
     
     <item>
       <title>12/06/2026 • 12:00 PM ET — College Basketball — Florida Gators vs Vermont Catamounts</title>
@@ -265,18 +265,6 @@
       <guid isPermaLink="false">401892880</guid>
     </item>
     <item>
-      <title>12/08/2026 • 12:00 AM ET — NBA — TBD vs TBD</title>
-      <description>Date: 12/08/2026 | Time: 12:00 AM ET | Status: Scheduled | Sport: NBA | Event: TBD at TBD</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401937079</guid>
-    </item>
-    <item>
-      <title>12/08/2026 • 12:00 AM ET — NBA — TBD vs San Antonio Spurs</title>
-      <description>Date: 12/08/2026 | Time: 12:00 AM ET | Status: Scheduled | Sport: NBA | Event: San Antonio Spurs at TBD</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401937080</guid>
-    </item>
-    <item>
       <title>12/08/2026 • 6:30 PM ET — College Basketball — Houston Cougars vs Alabama Crimson Tide</title>
       <description>Date: 12/08/2026 | Time: 6:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: Alabama Crimson Tide at Houston Cougars | Venue: Madison Square Garden</description>
       <pubDate>Tue, 08 Dec 2026 18:30:00 -0500</pubDate>
@@ -287,6 +275,12 @@
       <description>Date: 12/08/2026 | Time: 6:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: Wagner Seahawks at St. John's Red Storm | Venue: Carnesecca Arena</description>
       <pubDate>Tue, 08 Dec 2026 18:30:00 -0500</pubDate>
       <guid isPermaLink="false">401920684</guid>
+    </item>
+    <item>
+      <title>12/08/2026 • 7:00 PM ET — NBA — Atlanta Hawks vs Boston Celtics</title>
+      <description>Date: 12/08/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NBA | Event: Boston Celtics at Atlanta Hawks | Venue: State Farm Arena</description>
+      <pubDate>Tue, 08 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401937079</guid>
     </item>
     <item>
       <title>12/08/2026 • 7:00 PM ET — College Basketball — Virginia Cavaliers vs Bethune-Cookman Wildcats</title>
@@ -385,6 +379,12 @@
       <guid isPermaLink="false">401906786</guid>
     </item>
     <item>
+      <title>12/08/2026 • 9:30 PM ET — NBA — Memphis Grizzlies vs San Antonio Spurs</title>
+      <description>Date: 12/08/2026 | Time: 9:30 PM ET | Status: Scheduled | Sport: NBA | Event: San Antonio Spurs at Memphis Grizzlies | Venue: FedExForum</description>
+      <pubDate>Tue, 08 Dec 2026 21:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401937080</guid>
+    </item>
+    <item>
       <title>12/08/2026 • 9:30 PM ET — College Basketball — San Diego Toreros vs USC Trojans</title>
       <description>Date: 12/08/2026 | Time: 9:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: USC Trojans at San Diego Toreros | Venue: Jenny Craig Pavilion</description>
       <pubDate>Tue, 08 Dec 2026 21:30:00 -0500</pubDate>
@@ -461,6 +461,12 @@
       <description>Date: 12/10/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NBA | Event: Indiana Pacers at Washington Wizards | Venue: Capital One Arena</description>
       <pubDate>Thu, 10 Dec 2026 19:00:00 -0500</pubDate>
       <guid isPermaLink="false">401937109</guid>
+    </item>
+    <item>
+      <title>12/10/2026 • 7:00 PM ET — NBA — Philadelphia 76ers vs Detroit Pistons</title>
+      <description>Date: 12/10/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NBA | Event: Detroit Pistons at Philadelphia 76ers | Venue: Xfinity Mobile Arena</description>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401938680</guid>
     </item>
     <item>
       <title>12/10/2026 • 7:00 PM ET — College Basketball — Illinois State Redbirds vs Long Beach State Beach</title>
@@ -581,6 +587,12 @@
       <description>Date: 12/10/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: NBA | Event: Toronto Raptors at Milwaukee Bucks | Venue: Fiserv Forum</description>
       <pubDate>Thu, 10 Dec 2026 20:00:00 -0500</pubDate>
       <guid isPermaLink="false">401937112</guid>
+    </item>
+    <item>
+      <title>12/10/2026 • 8:00 PM ET — NBA — Dallas Mavericks vs Portland Trail Blazers</title>
+      <description>Date: 12/10/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: NBA | Event: Portland Trail Blazers at Dallas Mavericks | Venue: American Airlines Center</description>
+      <pubDate>Thu, 10 Dec 2026 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401938765</guid>
     </item>
     <item>
       <title>12/10/2026 • 8:00 PM ET — College Basketball — Northern Arizona Lumberjacks vs Nelson American Indian Warriors</title>
@@ -719,12 +731,6 @@
       <description>Date: 12/11/2026 | Time: 10:00 PM ET | Status: Scheduled | Sport: NHL | Event: Los Angeles Kings at San Jose Sharks | Venue: SAP Center at San Jose</description>
       <pubDate>Fri, 11 Dec 2026 22:00:00 -0500</pubDate>
       <guid isPermaLink="false">401892908</guid>
-    </item>
-    <item>
-      <title>12/12/2026 • 12:00 PM ET — College Football — TBD vs TBD</title>
-      <description>Date: 12/12/2026 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Football | Event: TBD at TBD | Venue: Mercedes-Benz Stadium</description>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401874421</guid>
     </item>
     <item>
       <title>12/12/2026 • 12:00 PM ET — College Basketball — Florida Gators vs Georgia Tech Yellow Jackets</title>
