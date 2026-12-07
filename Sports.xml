@@ -4,11 +4,11 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Mon, 07 Dec 2026 05:22:54 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:57:31 -0500</lastBuildDate>
     
     <item>
       <title>12/07/2026 • 1:00 PM ET — NHL — New York Islanders vs Colorado Avalanche</title>
-      <description>Date: 12/07/2026 | Time: 1:00 PM ET | Status: Scheduled | Sport: NHL | Event: Colorado Avalanche at New York Islanders | Venue: UBS Arena</description>
+      <description>Date: 12/07/2026 | Time: 1:00 PM ET | Status: Final | Sport: NHL | Event: Colorado Avalanche at New York Islanders | Venue: UBS Arena</description>
       <pubDate>Mon, 07 Dec 2026 13:00:00 -0500</pubDate>
       <guid isPermaLink="false">401892877</guid>
     </item>
@@ -91,16 +91,16 @@
       <guid isPermaLink="false">401937079</guid>
     </item>
     <item>
-      <title>12/08/2026 • 7:00 PM ET — College Basketball — Virginia Cavaliers vs Bethune-Cookman Wildcats</title>
-      <description>Date: 12/08/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Bethune-Cookman Wildcats at Virginia Cavaliers | Venue: John Paul Jones Arena</description>
-      <pubDate>Tue, 08 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401920431</guid>
-    </item>
-    <item>
       <title>12/08/2026 • 7:00 PM ET — College Basketball — Minnesota Golden Gophers vs Illinois Fighting Illini</title>
       <description>Date: 12/08/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Illinois Fighting Illini at Minnesota Golden Gophers | Venue: The Barn by Blue Cross and Blue Shield of Minnesota</description>
       <pubDate>Tue, 08 Dec 2026 19:00:00 -0500</pubDate>
       <guid isPermaLink="false">401921883</guid>
+    </item>
+    <item>
+      <title>12/08/2026 • 7:00 PM ET — College Basketball — Virginia Cavaliers vs Bethune-Cookman Wildcats</title>
+      <description>Date: 12/08/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Bethune-Cookman Wildcats at Virginia Cavaliers | Venue: John Paul Jones Arena</description>
+      <pubDate>Tue, 08 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401920431</guid>
     </item>
     <item>
       <title>12/08/2026 • 7:00 PM ET — College Basketball — UConn Huskies vs Mississippi Valley State Delta Devils</title>
@@ -655,8 +655,8 @@
       <guid isPermaLink="false">401910091</guid>
     </item>
     <item>
-      <title>12/12/2026 • 7:00 PM ET — College Basketball — Nebraska Cornhuskers vs Missouri Tigers</title>
-      <description>Date: 12/12/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Missouri Tigers at Nebraska Cornhuskers | Venue: T-Mobile Center</description>
+      <title>12/12/2026 • 7:00 PM ET — College Basketball — Missouri Tigers vs Nebraska Cornhuskers</title>
+      <description>Date: 12/12/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Nebraska Cornhuskers at Missouri Tigers | Venue: T-Mobile Center</description>
       <pubDate>Sat, 12 Dec 2026 19:00:00 -0500</pubDate>
       <guid isPermaLink="false">401921690</guid>
     </item>
@@ -749,6 +749,12 @@
       <description>Date: 12/12/2026 | Time: 10:00 PM ET | Status: Scheduled | Sport: NBA | Event: Atlanta Hawks at Portland Trail Blazers | Venue: Moda Center</description>
       <pubDate>Sat, 12 Dec 2026 22:00:00 -0500</pubDate>
       <guid isPermaLink="false">401910097</guid>
+    </item>
+    <item>
+      <title>12/12/2026 • 10:00 PM ET — College Basketball — Utah State Aggies vs Winthrop Eagles</title>
+      <description>Date: 12/12/2026 | Time: 10:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Winthrop Eagles at Utah State Aggies | Venue: Dee Glen Smith Spectrum</description>
+      <pubDate>Sat, 12 Dec 2026 22:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401925714</guid>
     </item>
     <item>
       <title>12/12/2026 • 10:00 PM ET — NHL — Los Angeles Kings vs Vancouver Canucks</title>
