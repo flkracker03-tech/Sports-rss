@@ -4,44 +4,8 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Wed, 09 Dec 2026 17:07:42 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:24:03 -0500</lastBuildDate>
     
-    <item>
-      <title>12/09/2026 • 6:00 PM ET — College Basketball — Pittsburgh Panthers vs West Virginia Mountaineers</title>
-      <description>Date: 12/09/2026 | Time: 6:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: West Virginia Mountaineers at Pittsburgh Panthers | Venue: PPG Paints Arena</description>
-      <pubDate>Wed, 09 Dec 2026 18:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401909712</guid>
-    </item>
-    <item>
-      <title>12/09/2026 • 7:00 PM ET — NHL — New Jersey Devils vs Detroit Red Wings</title>
-      <description>Date: 12/09/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Detroit Red Wings at New Jersey Devils | Venue: Prudential Center</description>
-      <pubDate>Wed, 09 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401892891</guid>
-    </item>
-    <item>
-      <title>12/09/2026 • 7:30 PM ET — NHL — Dallas Stars vs Toronto Maple Leafs</title>
-      <description>Date: 12/09/2026 | Time: 7:30 PM ET | Status: Scheduled | Sport: NHL | Event: Toronto Maple Leafs at Dallas Stars | Venue: American Airlines Center</description>
-      <pubDate>Wed, 09 Dec 2026 19:30:00 -0500</pubDate>
-      <guid isPermaLink="false">401892892</guid>
-    </item>
-    <item>
-      <title>12/09/2026 • 8:30 PM ET — College Basketball — Maryland Terrapins vs Michigan State Spartans</title>
-      <description>Date: 12/09/2026 | Time: 8:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: Michigan State Spartans at Maryland Terrapins | Venue: XFINITY Center</description>
-      <pubDate>Wed, 09 Dec 2026 20:30:00 -0500</pubDate>
-      <guid isPermaLink="false">401921886</guid>
-    </item>
-    <item>
-      <title>12/09/2026 • 9:30 PM ET — NHL — Los Angeles Kings vs San Jose Sharks</title>
-      <description>Date: 12/09/2026 | Time: 9:30 PM ET | Status: Scheduled | Sport: NHL | Event: San Jose Sharks at Los Angeles Kings | Venue: crypto.com Arena</description>
-      <pubDate>Wed, 09 Dec 2026 21:30:00 -0500</pubDate>
-      <guid isPermaLink="false">401892893</guid>
-    </item>
-    <item>
-      <title>12/09/2026 • 10:00 PM ET — College Basketball — BYU Cougars vs Utah State Aggies</title>
-      <description>Date: 12/09/2026 | Time: 10:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Utah State Aggies at BYU Cougars | Venue: Marriott Center</description>
-      <pubDate>Wed, 09 Dec 2026 22:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401921743</guid>
-    </item>
     <item>
       <title>12/10/2026 • 4:00 PM ET — College Basketball — Portland Pilots vs Lamar Cardinals</title>
       <description>Date: 12/10/2026 | Time: 4:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Lamar Cardinals at Portland Pilots | Venue: Chiles Center</description>
@@ -1187,6 +1151,90 @@
       <description>Date: 12/16/2026 | Time: 10:00 PM ET | Status: Scheduled | Sport: NHL | Event: San Jose Sharks at Vegas Golden Knights | Venue: T-Mobile Arena</description>
       <pubDate>Wed, 16 Dec 2026 22:00:00 -0500</pubDate>
       <guid isPermaLink="false">401892945</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 7:00 PM ET — NBA — Indiana Pacers vs Portland Trail Blazers</title>
+      <description>Date: 12/17/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NBA | Event: Portland Trail Blazers at Indiana Pacers | Venue: Gainbridge Fieldhouse</description>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910130</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 7:00 PM ET — NBA — Philadelphia 76ers vs Dallas Mavericks</title>
+      <description>Date: 12/17/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NBA | Event: Dallas Mavericks at Philadelphia 76ers | Venue: Xfinity Mobile Arena</description>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910131</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 7:00 PM ET — College Basketball — Nebraska Cornhuskers vs Mount St. Mary's Mountaineers</title>
+      <description>Date: 12/17/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Mount St. Mary's Mountaineers at Nebraska Cornhuskers | Venue: Pinnacle Bank Arena</description>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401920927</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 7:00 PM ET — NHL — Boston Bruins vs St. Louis Blues</title>
+      <description>Date: 12/17/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: St. Louis Blues at Boston Bruins | Venue: TD Garden</description>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401892946</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 7:00 PM ET — NHL — Tampa Bay Lightning vs Calgary Flames</title>
+      <description>Date: 12/17/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Calgary Flames at Tampa Bay Lightning | Venue: Benchmark International Arena</description>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401892947</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 7:00 PM ET — NHL — Pittsburgh Penguins vs Los Angeles Kings</title>
+      <description>Date: 12/17/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Los Angeles Kings at Pittsburgh Penguins | Venue: PPG Paints Arena</description>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401892949</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 7:00 PM ET — NHL — Washington Capitals vs Detroit Red Wings</title>
+      <description>Date: 12/17/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Detroit Red Wings at Washington Capitals | Venue: Capital One Arena</description>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401892950</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 7:00 PM ET — NHL — Columbus Blue Jackets vs Seattle Kraken</title>
+      <description>Date: 12/17/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Seattle Kraken at Columbus Blue Jackets | Venue: Nationwide Arena</description>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401892951</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 7:30 PM ET — NHL — New Jersey Devils vs Toronto Maple Leafs</title>
+      <description>Date: 12/17/2026 | Time: 7:30 PM ET | Status: Scheduled | Sport: NHL | Event: Toronto Maple Leafs at New Jersey Devils | Venue: Prudential Center</description>
+      <pubDate>Thu, 17 Dec 2026 19:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401892948</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 8:00 PM ET — College Basketball — Duke Blue Devils vs Grambling Tigers</title>
+      <description>Date: 12/17/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Grambling Tigers at Duke Blue Devils | Venue: Cameron Indoor Stadium</description>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401909691</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 8:00 PM ET — NHL — Edmonton Oilers vs Dallas Stars</title>
+      <description>Date: 12/17/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: NHL | Event: Dallas Stars at Edmonton Oilers | Venue: Rogers Place</description>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401892952</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 8:15 PM ET — NFL — Los Angeles Chargers vs San Francisco 49ers</title>
+      <description>Date: 12/17/2026 | Time: 8:15 PM ET | Status: Scheduled | Sport: NFL | Event: San Francisco 49ers at Los Angeles Chargers | Venue: SoFi Stadium</description>
+      <pubDate>Thu, 17 Dec 2026 20:15:00 -0500</pubDate>
+      <guid isPermaLink="false">401873124</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 9:00 PM ET — NBA — Denver Nuggets vs Atlanta Hawks</title>
+      <description>Date: 12/17/2026 | Time: 9:00 PM ET | Status: Scheduled | Sport: NBA | Event: Atlanta Hawks at Denver Nuggets | Venue: Ball Arena</description>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910132</guid>
+    </item>
+    <item>
+      <title>12/17/2026 • 9:00 PM ET — NHL — Utah Mammoth vs Carolina Hurricanes</title>
+      <description>Date: 12/17/2026 | Time: 9:00 PM ET | Status: Scheduled | Sport: NHL | Event: Carolina Hurricanes at Utah Mammoth | Venue: Delta Center</description>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401892953</guid>
     </item>
   </channel>
 </rss>
