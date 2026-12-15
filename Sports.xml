@@ -4,8 +4,14 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Mon, 14 Dec 2026 21:47:18 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:42:40 -0500</lastBuildDate>
     
+    <item>
+      <title>12/15/2026 • 5:30 PM ET — College Football — Tulsa Golden Hurricane vs Kennesaw State Owls</title>
+      <description>Date: 12/15/2026 | Time: 5:30 PM ET | Status: In Progress | Sport: College Football | Event: Kennesaw State Owls at Tulsa Golden Hurricane | Venue: Cramton Bowl</description>
+      <pubDate>Tue, 15 Dec 2026 17:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401874403</guid>
+    </item>
     <item>
       <title>12/15/2026 • 7:00 PM ET — College Basketball — Duke Blue Devils vs Campbell Fighting Camels</title>
       <description>Date: 12/15/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Campbell Fighting Camels at Duke Blue Devils | Venue: Cameron Indoor Stadium</description>
@@ -89,6 +95,12 @@
       <description>Date: 12/15/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: NHL | Event: Toronto Maple Leafs at Minnesota Wild | Venue: Grand Casino Arena</description>
       <pubDate>Tue, 15 Dec 2026 20:00:00 -0500</pubDate>
       <guid isPermaLink="false">401892939</guid>
+    </item>
+    <item>
+      <title>12/15/2026 • 9:00 PM ET — College Football — North Texas Mean Green vs Buffalo Bulls</title>
+      <description>Date: 12/15/2026 | Time: 9:00 PM ET | Status: Scheduled | Sport: College Football | Event: Buffalo Bulls at North Texas Mean Green | Venue: Ford Center At The Star</description>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401874404</guid>
     </item>
     <item>
       <title>12/15/2026 • 9:00 PM ET — College Basketball — BYU Cougars vs Weber State Wildcats</title>
@@ -757,8 +769,8 @@
       <guid isPermaLink="false">401910149</guid>
     </item>
     <item>
-      <title>12/20/2026 • 3:00 PM ET — College Basketball — UConn Huskies vs Virginia Cavaliers</title>
-      <description>Date: 12/20/2026 | Time: 3:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Virginia Cavaliers at UConn Huskies | Venue: Madison Square Garden</description>
+      <title>12/20/2026 • 3:00 PM ET — College Basketball — Virginia Cavaliers vs UConn Huskies</title>
+      <description>Date: 12/20/2026 | Time: 3:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: UConn Huskies at Virginia Cavaliers | Venue: Madison Square Garden</description>
       <pubDate>Sun, 20 Dec 2026 15:00:00 -0500</pubDate>
       <guid isPermaLink="false">401920433</guid>
     </item>
