@@ -4,17 +4,17 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Mon, 21 Dec 2026 03:54:38 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:39:51 -0500</lastBuildDate>
     
     <item>
       <title>12/21/2026 • 11:00 AM ET — College Football — Middle Tennessee Blue Raiders vs App State Mountaineers</title>
-      <description>Date: 12/21/2026 | Time: 11:00 AM ET | Status: Scheduled | Sport: College Football | Event: App State Mountaineers at Middle Tennessee Blue Raiders | Venue: Brooks Stadium (SC)</description>
+      <description>Date: 12/21/2026 | Time: 11:00 AM ET | Status: In Progress | Sport: College Football | Event: App State Mountaineers at Middle Tennessee Blue Raiders | Venue: Brooks Stadium (SC)</description>
       <pubDate>Mon, 21 Dec 2026 11:00:00 -0500</pubDate>
       <guid isPermaLink="false">401874407</guid>
     </item>
     <item>
       <title>12/21/2026 • 1:00 PM ET — College Basketball — Miami Hurricanes vs South Carolina Upstate Spartans</title>
-      <description>Date: 12/21/2026 | Time: 1:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: South Carolina Upstate Spartans at Miami Hurricanes | Venue: Watsco Center</description>
+      <description>Date: 12/21/2026 | Time: 1:00 PM ET | Status: In Progress | Sport: College Basketball | Event: South Carolina Upstate Spartans at Miami Hurricanes | Venue: Watsco Center</description>
       <pubDate>Mon, 21 Dec 2026 13:00:00 -0500</pubDate>
       <guid isPermaLink="false">401921726</guid>
     </item>
@@ -881,6 +881,12 @@
       <description>Date: 12/28/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Jackson State Tigers at Ole Miss Rebels | Venue: The Sandy and John Black Pavilion at Ole Miss</description>
       <pubDate>Mon, 28 Dec 2026 19:00:00 -0500</pubDate>
       <guid isPermaLink="false">401921041</guid>
+    </item>
+    <item>
+      <title>12/28/2026 • 7:00 PM ET — College Basketball — Kentucky Wildcats vs Gardner-Webb Runnin' Bulldogs</title>
+      <description>Date: 12/28/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats | Venue: Rupp Arena</description>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401911400</guid>
     </item>
     <item>
       <title>12/28/2026 • 7:00 PM ET — NHL — Buffalo Sabres vs Detroit Red Wings</title>
