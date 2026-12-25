@@ -4,26 +4,8 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Thu, 24 Dec 2026 15:28:33 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:36:46 -0500</lastBuildDate>
     
-    <item>
-      <title>12/24/2026 • 2:30 PM ET — College Football — Tulane Green Wave vs Wyoming Cowboys</title>
-      <description>Date: 12/24/2026 | Time: 2:30 PM ET | Status: In Progress | Sport: College Football | Event: Wyoming Cowboys at Tulane Green Wave | Venue: University Stadium (NM)</description>
-      <pubDate>Thu, 24 Dec 2026 14:30:00 -0500</pubDate>
-      <guid isPermaLink="false">401874415</guid>
-    </item>
-    <item>
-      <title>12/24/2026 • 7:00 PM ET — College Football — UNLV Rebels vs San Diego State Aztecs</title>
-      <description>Date: 12/24/2026 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Football | Event: San Diego State Aztecs at UNLV Rebels | Venue: Clarence T.C. Ching Athletics Complex</description>
-      <pubDate>Thu, 24 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401874416</guid>
-    </item>
-    <item>
-      <title>12/24/2026 • 8:15 PM ET — NFL — Philadelphia Eagles vs Houston Texans</title>
-      <description>Date: 12/24/2026 | Time: 8:15 PM ET | Status: Scheduled | Sport: NFL | Event: Houston Texans at Philadelphia Eagles | Venue: Lincoln Financial Field</description>
-      <pubDate>Thu, 24 Dec 2026 20:15:00 -0500</pubDate>
-      <guid isPermaLink="false">401873140</guid>
-    </item>
     <item>
       <title>12/25/2026 • 12:00 PM ET — NBA — New York Knicks vs San Antonio Spurs</title>
       <description>Date: 12/25/2026 | Time: 12:00 PM ET | Status: Scheduled | Sport: NBA | Event: San Antonio Spurs at New York Knicks | Venue: Madison Square Garden</description>
@@ -995,6 +977,96 @@
       <description>Date: 12/31/2026 | Time: 9:00 PM ET | Status: Scheduled | Sport: NHL | Event: New York Rangers at Dallas Stars | Venue: American Airlines Center</description>
       <pubDate>Thu, 31 Dec 2026 21:00:00 -0500</pubDate>
       <guid isPermaLink="false">401893041</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 12:00 PM ET — College Football — Notre Dame Fighting Irish vs Iowa Hawkeyes</title>
+      <description>Date: 01/01/2027 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Football | Event: Iowa Hawkeyes at Notre Dame Fighting Irish | Venue: AT&amp;T Stadium</description>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401874320</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 2:00 PM ET — NHL — Nashville Predators vs Florida Panthers</title>
+      <description>Date: 01/01/2027 | Time: 2:00 PM ET | Status: Scheduled | Sport: NHL | Event: Florida Panthers at Nashville Predators | Venue: Bridgestone Arena</description>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893042</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 3:00 PM ET — NHL — Chicago Blackhawks vs Boston Bruins</title>
+      <description>Date: 01/01/2027 | Time: 3:00 PM ET | Status: Scheduled | Sport: NHL | Event: Boston Bruins at Chicago Blackhawks | Venue: United Center</description>
+      <pubDate>Fri, 01 Jan 2027 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893043</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 4:00 PM ET — College Football — Georgia Bulldogs vs BYU Cougars</title>
+      <description>Date: 01/01/2027 | Time: 4:00 PM ET | Status: Scheduled | Sport: College Football | Event: BYU Cougars at Georgia Bulldogs | Venue: Mercedes-Benz Stadium</description>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401874342</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 4:00 PM ET — College Basketball — Utah State Aggies vs Westminster (UT) Griffins</title>
+      <description>Date: 01/01/2027 | Time: 4:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Westminster (UT) Griffins at Utah State Aggies | Venue: Dee Glen Smith Spectrum</description>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401929294</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 4:00 PM ET — NHL — Anaheim Ducks vs New Jersey Devils</title>
+      <description>Date: 01/01/2027 | Time: 4:00 PM ET | Status: Scheduled | Sport: NHL | Event: New Jersey Devils at Anaheim Ducks | Venue: Honda Center</description>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893044</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 4:00 PM ET — NHL — San Jose Sharks vs Philadelphia Flyers</title>
+      <description>Date: 01/01/2027 | Time: 4:00 PM ET | Status: Scheduled | Sport: NHL | Event: Philadelphia Flyers at San Jose Sharks | Venue: SAP Center at San Jose</description>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893045</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 5:00 PM ET — NBA — Washington Wizards vs San Antonio Spurs</title>
+      <description>Date: 01/01/2027 | Time: 5:00 PM ET | Status: Scheduled | Sport: NBA | Event: San Antonio Spurs at Washington Wizards | Venue: Capital One Arena</description>
+      <pubDate>Fri, 01 Jan 2027 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910235</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 6:00 PM ET — NHL — Pittsburgh Penguins vs Minnesota Wild</title>
+      <description>Date: 01/01/2027 | Time: 6:00 PM ET | Status: Scheduled | Sport: NHL | Event: Minnesota Wild at Pittsburgh Penguins | Venue: PPG Paints Arena</description>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893046</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 7:30 PM ET — NBA — Detroit Pistons vs Orlando Magic</title>
+      <description>Date: 01/01/2027 | Time: 7:30 PM ET | Status: Scheduled | Sport: NBA | Event: Orlando Magic at Detroit Pistons | Venue: Little Caesars Arena</description>
+      <pubDate>Fri, 01 Jan 2027 19:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401910236</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 7:30 PM ET — NBA — Toronto Raptors vs LA Clippers</title>
+      <description>Date: 01/01/2027 | Time: 7:30 PM ET | Status: Scheduled | Sport: NBA | Event: LA Clippers at Toronto Raptors | Venue: Scotiabank Arena</description>
+      <pubDate>Fri, 01 Jan 2027 19:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401910237</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 8:00 PM ET — College Football — Wake Forest Demon Deacons vs Texas Longhorns</title>
+      <description>Date: 01/01/2027 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Football | Event: Texas Longhorns at Wake Forest Demon Deacons | Venue: Rose Bowl</description>
+      <pubDate>Fri, 01 Jan 2027 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401874321</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 8:00 PM ET — NBA — Milwaukee Bucks vs Philadelphia 76ers</title>
+      <description>Date: 01/01/2027 | Time: 8:00 PM ET | Status: Scheduled | Sport: NBA | Event: Philadelphia 76ers at Milwaukee Bucks | Venue: Fiserv Forum</description>
+      <pubDate>Fri, 01 Jan 2027 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910238</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 8:30 PM ET — NBA — Houston Rockets vs Dallas Mavericks</title>
+      <description>Date: 01/01/2027 | Time: 8:30 PM ET | Status: Scheduled | Sport: NBA | Event: Dallas Mavericks at Houston Rockets | Venue: Toyota Center (Houston)</description>
+      <pubDate>Fri, 01 Jan 2027 20:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401910239</guid>
+    </item>
+    <item>
+      <title>01/01/2027 • 9:30 PM ET — NBA — Utah Jazz vs Boston Celtics</title>
+      <description>Date: 01/01/2027 | Time: 9:30 PM ET | Status: Scheduled | Sport: NBA | Event: Boston Celtics at Utah Jazz | Venue: Delta Center</description>
+      <pubDate>Fri, 01 Jan 2027 21:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401910240</guid>
     </item>
   </channel>
 </rss>
