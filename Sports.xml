@@ -4,56 +4,8 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Fri, 25 Dec 2026 15:11:31 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:01:39 -0500</lastBuildDate>
     
-    <item>
-      <title>12/25/2026 • 12:00 PM ET — NBA — New York Knicks vs San Antonio Spurs</title>
-      <description>Date: 12/25/2026 | Time: 12:00 PM ET | Status: Final | Sport: NBA | Event: San Antonio Spurs at New York Knicks | Venue: Madison Square Garden</description>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401909097</guid>
-    </item>
-    <item>
-      <title>12/25/2026 • 1:00 PM ET — NFL — Chicago Bears vs Green Bay Packers</title>
-      <description>Date: 12/25/2026 | Time: 1:00 PM ET | Status: In Progress | Sport: NFL | Event: Green Bay Packers at Chicago Bears | Venue: Soldier Field</description>
-      <pubDate>Fri, 25 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401873141</guid>
-    </item>
-    <item>
-      <title>12/25/2026 • 2:30 PM ET — NBA — Boston Celtics vs Miami Heat</title>
-      <description>Date: 12/25/2026 | Time: 2:30 PM ET | Status: In Progress | Sport: NBA | Event: Miami Heat at Boston Celtics | Venue: TD Garden</description>
-      <pubDate>Fri, 25 Dec 2026 14:30:00 -0500</pubDate>
-      <guid isPermaLink="false">401909098</guid>
-    </item>
-    <item>
-      <title>12/25/2026 • 4:30 PM ET — NFL — Denver Broncos vs Buffalo Bills</title>
-      <description>Date: 12/25/2026 | Time: 4:30 PM ET | Status: Scheduled | Sport: NFL | Event: Buffalo Bills at Denver Broncos | Venue: Empower Field at Mile High</description>
-      <pubDate>Fri, 25 Dec 2026 16:30:00 -0500</pubDate>
-      <guid isPermaLink="false">401873142</guid>
-    </item>
-    <item>
-      <title>12/25/2026 • 5:00 PM ET — NBA — Los Angeles Lakers vs Philadelphia 76ers</title>
-      <description>Date: 12/25/2026 | Time: 5:00 PM ET | Status: Scheduled | Sport: NBA | Event: Philadelphia 76ers at Los Angeles Lakers | Venue: crypto.com Arena</description>
-      <pubDate>Fri, 25 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401909099</guid>
-    </item>
-    <item>
-      <title>12/25/2026 • 8:00 PM ET — NBA — Minnesota Timberwolves vs Oklahoma City Thunder</title>
-      <description>Date: 12/25/2026 | Time: 8:00 PM ET | Status: Scheduled | Sport: NBA | Event: Oklahoma City Thunder at Minnesota Timberwolves | Venue: Target Center</description>
-      <pubDate>Fri, 25 Dec 2026 20:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401909100</guid>
-    </item>
-    <item>
-      <title>12/25/2026 • 8:15 PM ET — NFL — Seattle Seahawks vs Los Angeles Rams</title>
-      <description>Date: 12/25/2026 | Time: 8:15 PM ET | Status: Scheduled | Sport: NFL | Event: Los Angeles Rams at Seattle Seahawks | Venue: Lumen Field</description>
-      <pubDate>Fri, 25 Dec 2026 20:15:00 -0500</pubDate>
-      <guid isPermaLink="false">401873143</guid>
-    </item>
-    <item>
-      <title>12/25/2026 • 10:30 PM ET — NBA — Golden State Warriors vs Denver Nuggets</title>
-      <description>Date: 12/25/2026 | Time: 10:30 PM ET | Status: Scheduled | Sport: NBA | Event: Denver Nuggets at Golden State Warriors | Venue: Chase Center</description>
-      <pubDate>Fri, 25 Dec 2026 22:30:00 -0500</pubDate>
-      <guid isPermaLink="false">401909101</guid>
-    </item>
     <item>
       <title>12/26/2026 • 12:00 PM ET — College Football — Northwestern Wildcats vs Virginia Cavaliers</title>
       <description>Date: 12/26/2026 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Football | Event: Virginia Cavaliers at Northwestern Wildcats | Venue: Yankee Stadium</description>
@@ -1067,6 +1019,288 @@
       <description>Date: 01/01/2027 | Time: 9:30 PM ET | Status: Scheduled | Sport: NBA | Event: Boston Celtics at Utah Jazz | Venue: Delta Center</description>
       <pubDate>Fri, 01 Jan 2027 21:30:00 -0500</pubDate>
       <guid isPermaLink="false">401910240</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 12:00 PM ET — College Football — Wisconsin Badgers vs Oklahoma Sooners</title>
+      <description>Date: 01/02/2027 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Football | Event: Oklahoma Sooners at Wisconsin Badgers | Venue: Camping World Stadium</description>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401874432</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 12:00 PM ET — College Basketball — Iowa State Cyclones vs Arizona Wildcats</title>
+      <description>Date: 01/02/2027 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Arizona Wildcats at Iowa State Cyclones | Venue: Hilton Coliseum</description>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401922769</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 12:00 PM ET — College Basketball — Cincinnati Bearcats vs Texas Tech Red Raiders</title>
+      <description>Date: 01/02/2027 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Texas Tech Red Raiders at Cincinnati Bearcats | Venue: Fifth Third Arena (OH)</description>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401922774</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 12:00 PM ET — College Basketball — Oklahoma Sooners vs Kentucky Wildcats</title>
+      <description>Date: 01/02/2027 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Kentucky Wildcats at Oklahoma Sooners | Venue: Lloyd Noble Center</description>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401902306</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 1:00 PM ET — NBA — Charlotte Hornets vs Cleveland Cavaliers</title>
+      <description>Date: 01/02/2027 | Time: 1:00 PM ET | Status: Scheduled | Sport: NBA | Event: Cleveland Cavaliers at Charlotte Hornets | Venue: Spectrum Center</description>
+      <pubDate>Sat, 02 Jan 2027 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910241</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 1:00 PM ET — College Basketball — Ole Miss Rebels vs Georgia Bulldogs</title>
+      <description>Date: 01/02/2027 | Time: 1:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Georgia Bulldogs at Ole Miss Rebels | Venue: The Sandy and John Black Pavilion at Ole Miss</description>
+      <pubDate>Sat, 02 Jan 2027 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401902308</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 1:00 PM ET — NHL — Florida Panthers vs Montreal Canadiens</title>
+      <description>Date: 01/02/2027 | Time: 1:00 PM ET | Status: Scheduled | Sport: NHL | Event: Montreal Canadiens at Florida Panthers | Venue: Amerant Bank Arena</description>
+      <pubDate>Sat, 02 Jan 2027 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893048</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 1:30 PM ET — College Basketball — Kansas Jayhawks vs West Virginia Mountaineers</title>
+      <description>Date: 01/02/2027 | Time: 1:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: West Virginia Mountaineers at Kansas Jayhawks | Venue: Allen Fieldhouse</description>
+      <pubDate>Sat, 02 Jan 2027 13:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401922776</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 2:00 PM ET — College Basketball — Tennessee Volunteers vs Vanderbilt Commodores</title>
+      <description>Date: 01/02/2027 | Time: 2:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Vanderbilt Commodores at Tennessee Volunteers | Venue: Food City Center</description>
+      <pubDate>Sat, 02 Jan 2027 14:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401902309</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 2:00 PM ET — College Basketball — Indiana Hoosiers vs USC Trojans</title>
+      <description>Date: 01/02/2027 | Time: 2:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: USC Trojans at Indiana Hoosiers | Venue: Simon Skjodt Assembly Hall</description>
+      <pubDate>Sat, 02 Jan 2027 14:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401921782</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 2:00 PM ET — College Basketball — Pittsburgh Panthers vs Miami Hurricanes</title>
+      <description>Date: 01/02/2027 | Time: 2:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Miami Hurricanes at Pittsburgh Panthers | Venue: Petersen Events Center</description>
+      <pubDate>Sat, 02 Jan 2027 14:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401918103</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 2:15 PM ET — College Basketball — Duke Blue Devils vs California Golden Bears</title>
+      <description>Date: 01/02/2027 | Time: 2:15 PM ET | Status: Scheduled | Sport: College Basketball | Event: California Golden Bears at Duke Blue Devils | Venue: Cameron Indoor Stadium</description>
+      <pubDate>Sat, 02 Jan 2027 14:15:00 -0500</pubDate>
+      <guid isPermaLink="false">401918100</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 3:30 PM ET — College Football — Louisiana Tech Bulldogs vs Memphis Tigers</title>
+      <description>Date: 01/02/2027 | Time: 3:30 PM ET | Status: Scheduled | Sport: College Football | Event: Memphis Tigers at Louisiana Tech Bulldogs | Venue: Gerald J. Ford Stadium</description>
+      <pubDate>Sat, 02 Jan 2027 15:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401874433</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 3:30 PM ET — College Basketball — LSU Tigers vs South Carolina Gamecocks</title>
+      <description>Date: 01/02/2027 | Time: 3:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: South Carolina Gamecocks at LSU Tigers | Venue: Pete Maravich Assembly Center</description>
+      <pubDate>Sat, 02 Jan 2027 15:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401902304</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 3:30 PM ET — NHL — Detroit Red Wings vs Edmonton Oilers</title>
+      <description>Date: 01/02/2027 | Time: 3:30 PM ET | Status: Scheduled | Sport: NHL | Event: Edmonton Oilers at Detroit Red Wings | Venue: Little Caesars Arena</description>
+      <pubDate>Sat, 02 Jan 2027 15:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401893047</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 3:45 PM ET — College Basketball — Nebraska Cornhuskers vs Michigan State Spartans</title>
+      <description>Date: 01/02/2027 | Time: 3:45 PM ET | Status: Scheduled | Sport: College Basketball | Event: Michigan State Spartans at Nebraska Cornhuskers | Venue: Pinnacle Bank Arena</description>
+      <pubDate>Sat, 02 Jan 2027 15:45:00 -0500</pubDate>
+      <guid isPermaLink="false">401921896</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 4:30 PM ET — NFL — Jacksonville Jaguars vs Washington Commanders</title>
+      <description>Date: 01/02/2027 | Time: 4:30 PM ET | Status: Scheduled | Sport: NFL | Event: Washington Commanders at Jacksonville Jaguars | Venue: EverBank Stadium</description>
+      <pubDate>Sat, 02 Jan 2027 16:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401873160</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 4:30 PM ET — College Football — North Dakota State Bison vs Ohio Bobcats</title>
+      <description>Date: 01/02/2027 | Time: 4:30 PM ET | Status: Scheduled | Sport: College Football | Event: Ohio Bobcats at North Dakota State Bison | Venue: Casino Del Sol Stadium</description>
+      <pubDate>Sat, 02 Jan 2027 16:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401923399</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 5:00 PM ET — NBA — Denver Nuggets vs New York Knicks</title>
+      <description>Date: 01/02/2027 | Time: 5:00 PM ET | Status: Scheduled | Sport: NBA | Event: New York Knicks at Denver Nuggets | Venue: Ball Arena</description>
+      <pubDate>Sat, 02 Jan 2027 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910242</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 6:00 PM ET — College Basketball — Texas Longhorns vs Florida Gators</title>
+      <description>Date: 01/02/2027 | Time: 6:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Florida Gators at Texas Longhorns | Venue: Moody Center</description>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401902310</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 6:00 PM ET — College Basketball — Virginia Cavaliers vs SMU Mustangs</title>
+      <description>Date: 01/02/2027 | Time: 6:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: SMU Mustangs at Virginia Cavaliers | Venue: John Paul Jones Arena</description>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401918102</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 6:00 PM ET — College Basketball — Maryland Terrapins vs UCLA Bruins</title>
+      <description>Date: 01/02/2027 | Time: 6:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: UCLA Bruins at Maryland Terrapins | Venue: XFINITY Center</description>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401921894</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 7:00 PM ET — NBA — Indiana Pacers vs Minnesota Timberwolves</title>
+      <description>Date: 01/02/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: NBA | Event: Minnesota Timberwolves at Indiana Pacers | Venue: Gainbridge Fieldhouse</description>
+      <pubDate>Sat, 02 Jan 2027 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910243</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 7:00 PM ET — NBA — New Orleans Pelicans vs Miami Heat</title>
+      <description>Date: 01/02/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: NBA | Event: Miami Heat at New Orleans Pelicans | Venue: Smoothie King Center</description>
+      <pubDate>Sat, 02 Jan 2027 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910244</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 7:00 PM ET — NHL — Tampa Bay Lightning vs Buffalo Sabres</title>
+      <description>Date: 01/02/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Buffalo Sabres at Tampa Bay Lightning | Venue: Benchmark International Arena</description>
+      <pubDate>Sat, 02 Jan 2027 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893049</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 7:00 PM ET — NHL — Washington Capitals vs Ottawa Senators</title>
+      <description>Date: 01/02/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Ottawa Senators at Washington Capitals | Venue: Capital One Arena</description>
+      <pubDate>Sat, 02 Jan 2027 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893050</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 7:00 PM ET — NHL — Carolina Hurricanes vs Nashville Predators</title>
+      <description>Date: 01/02/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Nashville Predators at Carolina Hurricanes | Venue: Lenovo Center</description>
+      <pubDate>Sat, 02 Jan 2027 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893051</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 7:00 PM ET — NHL — Columbus Blue Jackets vs Boston Bruins</title>
+      <description>Date: 01/02/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Boston Bruins at Columbus Blue Jackets | Venue: Nationwide Arena</description>
+      <pubDate>Sat, 02 Jan 2027 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893052</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 7:00 PM ET — NHL — Minnesota Wild vs St. Louis Blues</title>
+      <description>Date: 01/02/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: St. Louis Blues at Minnesota Wild | Venue: Grand Casino Arena</description>
+      <pubDate>Sat, 02 Jan 2027 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893053</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 7:00 PM ET — NHL — Winnipeg Jets vs Calgary Flames</title>
+      <description>Date: 01/02/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Calgary Flames at Winnipeg Jets | Venue: Canada Life Centre</description>
+      <pubDate>Sat, 02 Jan 2027 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893054</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 7:00 PM ET — NHL — San Jose Sharks vs Toronto Maple Leafs</title>
+      <description>Date: 01/02/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: NHL | Event: Toronto Maple Leafs at San Jose Sharks | Venue: SAP Center at San Jose</description>
+      <pubDate>Sat, 02 Jan 2027 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893055</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 7:30 PM ET — College Football — LSU Tigers vs Iowa State Cyclones</title>
+      <description>Date: 01/02/2027 | Time: 7:30 PM ET | Status: Scheduled | Sport: College Football | Event: Iowa State Cyclones at LSU Tigers | Venue: Simmons Bank Liberty Stadium</description>
+      <pubDate>Sat, 02 Jan 2027 19:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401874395</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 7:30 PM ET — NBA — Atlanta Hawks vs Dallas Mavericks</title>
+      <description>Date: 01/02/2027 | Time: 7:30 PM ET | Status: Scheduled | Sport: NBA | Event: Dallas Mavericks at Atlanta Hawks | Venue: State Farm Arena</description>
+      <pubDate>Sat, 02 Jan 2027 19:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401910245</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 8:00 PM ET — NFL — Los Angeles Chargers vs Kansas City Chiefs</title>
+      <description>Date: 01/02/2027 | Time: 8:00 PM ET | Status: Scheduled | Sport: NFL | Event: Kansas City Chiefs at Los Angeles Chargers | Venue: SoFi Stadium</description>
+      <pubDate>Sat, 02 Jan 2027 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401873158</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 8:00 PM ET — NBA — Chicago Bulls vs Los Angeles Lakers</title>
+      <description>Date: 01/02/2027 | Time: 8:00 PM ET | Status: Scheduled | Sport: NBA | Event: Los Angeles Lakers at Chicago Bulls | Venue: United Center</description>
+      <pubDate>Sat, 02 Jan 2027 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910246</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 8:00 PM ET — NBA — Oklahoma City Thunder vs Utah Jazz</title>
+      <description>Date: 01/02/2027 | Time: 8:00 PM ET | Status: Scheduled | Sport: NBA | Event: Utah Jazz at Oklahoma City Thunder | Venue: Paycom Center</description>
+      <pubDate>Sat, 02 Jan 2027 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910247</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 8:00 PM ET — College Basketball — Wisconsin Badgers vs Illinois Fighting Illini</title>
+      <description>Date: 01/02/2027 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Illinois Fighting Illini at Wisconsin Badgers | Venue: Kohl Center</description>
+      <pubDate>Sat, 02 Jan 2027 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401921836</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 8:00 PM ET — College Basketball — Houston Cougars vs TCU Horned Frogs</title>
+      <description>Date: 01/02/2027 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: TCU Horned Frogs at Houston Cougars | Venue: Fertitta Center</description>
+      <pubDate>Sat, 02 Jan 2027 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401922773</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 8:00 PM ET — NHL — Dallas Stars vs Chicago Blackhawks</title>
+      <description>Date: 01/02/2027 | Time: 8:00 PM ET | Status: Scheduled | Sport: NHL | Event: Chicago Blackhawks at Dallas Stars | Venue: American Airlines Center</description>
+      <pubDate>Sat, 02 Jan 2027 20:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893056</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 8:30 PM ET — NBA — Golden State Warriors vs Brooklyn Nets</title>
+      <description>Date: 01/02/2027 | Time: 8:30 PM ET | Status: Scheduled | Sport: NBA | Event: Brooklyn Nets at Golden State Warriors | Venue: Chase Center</description>
+      <pubDate>Sat, 02 Jan 2027 20:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401910248</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 8:30 PM ET — College Basketball — Texas A&amp;M Aggies vs Auburn Tigers</title>
+      <description>Date: 01/02/2027 | Time: 8:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: Auburn Tigers at Texas A&amp;M Aggies | Venue: Reed Arena</description>
+      <pubDate>Sat, 02 Jan 2027 20:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401902307</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 9:00 PM ET — NBA — Phoenix Suns vs Sacramento Kings</title>
+      <description>Date: 01/02/2027 | Time: 9:00 PM ET | Status: Scheduled | Sport: NBA | Event: Sacramento Kings at Phoenix Suns | Venue: Mortgage Matchup Center</description>
+      <pubDate>Sat, 02 Jan 2027 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910249</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 9:00 PM ET — NHL — Los Angeles Kings vs New Jersey Devils</title>
+      <description>Date: 01/02/2027 | Time: 9:00 PM ET | Status: Scheduled | Sport: NHL | Event: New Jersey Devils at Los Angeles Kings | Venue: crypto.com Arena</description>
+      <pubDate>Sat, 02 Jan 2027 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893057</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 10:00 PM ET — NBA — Portland Trail Blazers vs Boston Celtics</title>
+      <description>Date: 01/02/2027 | Time: 10:00 PM ET | Status: Scheduled | Sport: NBA | Event: Boston Celtics at Portland Trail Blazers | Venue: Moda Center</description>
+      <pubDate>Sat, 02 Jan 2027 22:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401910250</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 10:00 PM ET — NHL — Utah Mammoth vs Vancouver Canucks</title>
+      <description>Date: 01/02/2027 | Time: 10:00 PM ET | Status: Scheduled | Sport: NHL | Event: Vancouver Canucks at Utah Mammoth | Venue: Delta Center</description>
+      <pubDate>Sat, 02 Jan 2027 22:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893058</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 10:00 PM ET — NHL — Vegas Golden Knights vs Colorado Avalanche</title>
+      <description>Date: 01/02/2027 | Time: 10:00 PM ET | Status: Scheduled | Sport: NHL | Event: Colorado Avalanche at Vegas Golden Knights | Venue: T-Mobile Arena</description>
+      <pubDate>Sat, 02 Jan 2027 22:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893059</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 10:00 PM ET — NHL — Seattle Kraken vs New York Islanders</title>
+      <description>Date: 01/02/2027 | Time: 10:00 PM ET | Status: Scheduled | Sport: NHL | Event: New York Islanders at Seattle Kraken | Venue: Climate Pledge Arena</description>
+      <pubDate>Sat, 02 Jan 2027 22:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401893060</guid>
     </item>
   </channel>
 </rss>
