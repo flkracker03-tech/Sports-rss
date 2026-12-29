@@ -4,23 +4,23 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Tue, 29 Dec 2026 06:42:12 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:12:08 -0500</lastBuildDate>
     
     <item>
       <title>12/29/2026 • 12:00 PM ET — College Basketball — Clemson Tigers vs Virginia Cavaliers</title>
-      <description>Date: 12/29/2026 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Virginia Cavaliers at Clemson Tigers | Venue: Littlejohn Coliseum</description>
+      <description>Date: 12/29/2026 | Time: 12:00 PM ET | Status: Final | Sport: College Basketball | Event: Virginia Cavaliers at Clemson Tigers | Venue: Littlejohn Coliseum</description>
       <pubDate>Tue, 29 Dec 2026 12:00:00 -0500</pubDate>
       <guid isPermaLink="false">401918095</guid>
     </item>
     <item>
       <title>12/29/2026 • 2:00 PM ET — College Football — South Carolina Gamecocks vs East Carolina Pirates</title>
-      <description>Date: 12/29/2026 | Time: 2:00 PM ET | Status: Scheduled | Sport: College Football | Event: East Carolina Pirates at South Carolina Gamecocks | Venue: Protective Stadium</description>
+      <description>Date: 12/29/2026 | Time: 2:00 PM ET | Status: In Progress | Sport: College Football | Event: East Carolina Pirates at South Carolina Gamecocks | Venue: Protective Stadium</description>
       <pubDate>Tue, 29 Dec 2026 14:00:00 -0500</pubDate>
       <guid isPermaLink="false">401874424</guid>
     </item>
     <item>
       <title>12/29/2026 • 2:00 PM ET — College Basketball — Houston Cougars vs Texas A&amp;M-Corpus Christi Islanders</title>
-      <description>Date: 12/29/2026 | Time: 2:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Texas A&amp;M-Corpus Christi Islanders at Houston Cougars | Venue: Fertitta Center</description>
+      <description>Date: 12/29/2026 | Time: 2:00 PM ET | Status: In Progress | Sport: College Basketball | Event: Texas A&amp;M-Corpus Christi Islanders at Houston Cougars | Venue: Fertitta Center</description>
       <pubDate>Tue, 29 Dec 2026 14:00:00 -0500</pubDate>
       <guid isPermaLink="false">401925102</guid>
     </item>
@@ -1003,12 +1003,6 @@
       <guid isPermaLink="false">401873157</guid>
     </item>
     <item>
-      <title>01/04/2027 • 1:00 PM ET — College Basketball — New Haven Chargers vs Long Island University Sharks</title>
-      <description>Date: 01/04/2027 | Time: 1:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Long Island University Sharks at New Haven Chargers | Venue: Jeffery P. Hazell Athletics Center</description>
-      <pubDate>Mon, 04 Jan 2027 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401919815</guid>
-    </item>
-    <item>
       <title>01/04/2027 • 6:00 PM ET — College Basketball — Princeton Tigers vs Pennsylvania Quakers</title>
       <description>Date: 01/04/2027 | Time: 6:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Pennsylvania Quakers at Princeton Tigers | Venue: Jadwin Gymnasium</description>
       <pubDate>Mon, 04 Jan 2027 18:00:00 -0500</pubDate>
@@ -1051,6 +1045,12 @@
       <guid isPermaLink="false">401920825</guid>
     </item>
     <item>
+      <title>01/04/2027 • 7:00 PM ET — College Basketball — New Haven Chargers vs Long Island University Sharks</title>
+      <description>Date: 01/04/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Long Island University Sharks at New Haven Chargers | Venue: Jeffery P. Hazell Athletics Center</description>
+      <pubDate>Mon, 04 Jan 2027 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401919815</guid>
+    </item>
+    <item>
       <title>01/04/2027 • 7:00 PM ET — College Basketball — Le Moyne Dolphins vs Mercyhurst Lakers</title>
       <description>Date: 01/04/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Mercyhurst Lakers at Le Moyne Dolphins | Venue: Ted Grant Court</description>
       <pubDate>Mon, 04 Jan 2027 19:00:00 -0500</pubDate>
@@ -1079,12 +1079,6 @@
       <description>Date: 01/04/2027 | Time: 7:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: Northwestern State Demons at Nicholls Colonels | Venue: David R. Stopher Gymnasium</description>
       <pubDate>Mon, 04 Jan 2027 19:30:00 -0500</pubDate>
       <guid isPermaLink="false">401925071</guid>
-    </item>
-    <item>
-      <title>01/04/2027 • 7:30 PM ET — College Basketball — McNeese Cowboys vs Stephen F. Austin Lumberjacks</title>
-      <description>Date: 01/04/2027 | Time: 7:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: Stephen F. Austin Lumberjacks at McNeese Cowboys | Venue: Townsley Law Arena</description>
-      <pubDate>Mon, 04 Jan 2027 19:30:00 -0500</pubDate>
-      <guid isPermaLink="false">401925036</guid>
     </item>
     <item>
       <title>01/04/2027 • 7:30 PM ET — College Basketball — Bradley Braves vs Murray State Racers</title>
@@ -1175,6 +1169,12 @@
       <description>Date: 01/04/2027 | Time: 9:00 PM ET | Status: Scheduled | Sport: NHL | Event: Vegas Golden Knights at Colorado Avalanche | Venue: Ball Arena</description>
       <pubDate>Mon, 04 Jan 2027 21:00:00 -0500</pubDate>
       <guid isPermaLink="false">401893070</guid>
+    </item>
+    <item>
+      <title>01/04/2027 • 9:30 PM ET — College Basketball — McNeese Cowboys vs Stephen F. Austin Lumberjacks</title>
+      <description>Date: 01/04/2027 | Time: 9:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: Stephen F. Austin Lumberjacks at McNeese Cowboys | Venue: Townsley Law Arena</description>
+      <pubDate>Mon, 04 Jan 2027 21:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401925036</guid>
     </item>
     <item>
       <title>01/04/2027 • 10:00 PM ET — NBA — Portland Trail Blazers vs New York Knicks</title>
