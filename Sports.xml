@@ -4,7 +4,7 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Mon, 28 Dec 2026 22:36:05 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:42:12 -0500</lastBuildDate>
     
     <item>
       <title>12/29/2026 • 12:00 PM ET — College Basketball — Clemson Tigers vs Virginia Cavaliers</title>
@@ -1003,12 +1003,6 @@
       <guid isPermaLink="false">401873157</guid>
     </item>
     <item>
-      <title>01/04/2027 • 12:00 AM ET — College Basketball — Texas Southern Tigers vs Grambling Tigers</title>
-      <description>Date: 01/04/2027 | Time: 12:00 AM ET | Status: Scheduled | Sport: College Basketball | Event: Grambling Tigers at Texas Southern Tigers | Venue: H&amp;PE Arena</description>
-      <pubDate>Mon, 04 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401928394</guid>
-    </item>
-    <item>
       <title>01/04/2027 • 1:00 PM ET — College Basketball — New Haven Chargers vs Long Island University Sharks</title>
       <description>Date: 01/04/2027 | Time: 1:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Long Island University Sharks at New Haven Chargers | Venue: Jeffery P. Hazell Athletics Center</description>
       <pubDate>Mon, 04 Jan 2027 13:00:00 -0500</pubDate>
@@ -1151,6 +1145,12 @@
       <description>Date: 01/04/2027 | Time: 8:15 PM ET | Status: Scheduled | Sport: NFL | Event: Houston Texans at Green Bay Packers | Venue: Lambeau Field</description>
       <pubDate>Mon, 04 Jan 2027 20:15:00 -0500</pubDate>
       <guid isPermaLink="false">401873171</guid>
+    </item>
+    <item>
+      <title>01/04/2027 • 8:30 PM ET — College Basketball — Texas Southern Tigers vs Grambling Tigers</title>
+      <description>Date: 01/04/2027 | Time: 8:30 PM ET | Status: Scheduled | Sport: College Basketball | Event: Grambling Tigers at Texas Southern Tigers | Venue: H&amp;PE Arena</description>
+      <pubDate>Mon, 04 Jan 2027 20:30:00 -0500</pubDate>
+      <guid isPermaLink="false">401928394</guid>
     </item>
     <item>
       <title>01/04/2027 • 8:30 PM ET — College Basketball — Alabama A&amp;M Bulldogs vs Mississippi Valley State Delta Devils</title>
