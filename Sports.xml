@@ -4,17 +4,17 @@
     <title>Live &amp; Upcoming Sports</title>
     <description>Live and upcoming sports events with Eastern Time</description>
     <link>https://flkracker03-tech.github.io/Sports-rss/</link>
-    <lastBuildDate>Fri, 01 Jan 2027 06:52:49 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:30:26 -0500</lastBuildDate>
     
     <item>
       <title>01/01/2027 • 12:00 PM ET — College Football — Notre Dame Fighting Irish vs Iowa Hawkeyes</title>
-      <description>Date: 01/01/2027 | Time: 12:00 PM ET | Status: Scheduled | Sport: College Football | Event: Iowa Hawkeyes at Notre Dame Fighting Irish | Venue: AT&amp;T Stadium</description>
+      <description>Date: 01/01/2027 | Time: 12:00 PM ET | Status: In Progress | Sport: College Football | Event: Iowa Hawkeyes at Notre Dame Fighting Irish | Venue: AT&amp;T Stadium</description>
       <pubDate>Fri, 01 Jan 2027 12:00:00 -0500</pubDate>
       <guid isPermaLink="false">401874320</guid>
     </item>
     <item>
       <title>01/01/2027 • 2:00 PM ET — NHL — Nashville Predators vs Florida Panthers</title>
-      <description>Date: 01/01/2027 | Time: 2:00 PM ET | Status: Scheduled | Sport: NHL | Event: Florida Panthers at Nashville Predators | Venue: Bridgestone Arena</description>
+      <description>Date: 01/01/2027 | Time: 2:00 PM ET | Status: In Progress | Sport: NHL | Event: Florida Panthers at Nashville Predators | Venue: Bridgestone Arena</description>
       <pubDate>Fri, 01 Jan 2027 14:00:00 -0500</pubDate>
       <guid isPermaLink="false">401893042</guid>
     </item>
@@ -71,12 +71,6 @@
       <description>Date: 01/01/2027 | Time: 7:30 PM ET | Status: Scheduled | Sport: NBA | Event: LA Clippers at Toronto Raptors | Venue: Scotiabank Arena</description>
       <pubDate>Fri, 01 Jan 2027 19:30:00 -0500</pubDate>
       <guid isPermaLink="false">401910237</guid>
-    </item>
-    <item>
-      <title>01/01/2027 • 8:00 PM ET — College Football — Wake Forest Demon Deacons vs Texas Longhorns</title>
-      <description>Date: 01/01/2027 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Football | Event: Texas Longhorns at Wake Forest Demon Deacons | Venue: Rose Bowl</description>
-      <pubDate>Fri, 01 Jan 2027 20:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401874321</guid>
     </item>
     <item>
       <title>01/01/2027 • 8:00 PM ET — NBA — Milwaukee Bucks vs Philadelphia 76ers</title>
@@ -179,6 +173,12 @@
       <description>Date: 01/02/2027 | Time: 3:45 PM ET | Status: Scheduled | Sport: College Basketball | Event: Michigan State Spartans at Nebraska Cornhuskers | Venue: Pinnacle Bank Arena</description>
       <pubDate>Sat, 02 Jan 2027 15:45:00 -0500</pubDate>
       <guid isPermaLink="false">401921896</guid>
+    </item>
+    <item>
+      <title>01/02/2027 • 4:00 PM ET — College Football — Wake Forest Demon Deacons vs Texas Longhorns</title>
+      <description>Date: 01/02/2027 | Time: 4:00 PM ET | Status: Scheduled | Sport: College Football | Event: Texas Longhorns at Wake Forest Demon Deacons | Venue: Rose Bowl</description>
+      <pubDate>Sat, 02 Jan 2027 16:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401874321</guid>
     </item>
     <item>
       <title>01/02/2027 • 4:00 PM ET — College Basketball — Oklahoma Sooners vs Kentucky Wildcats</title>
@@ -1105,6 +1105,12 @@
       <guid isPermaLink="false">401913278</guid>
     </item>
     <item>
+      <title>01/07/2027 • 7:00 PM ET — College Basketball — Arkansas State Red Wolves vs App State Mountaineers</title>
+      <description>Date: 01/07/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: App State Mountaineers at Arkansas State Red Wolves | Venue: First National Bank Arena</description>
+      <pubDate>Thu, 07 Jan 2027 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">401911972</guid>
+    </item>
+    <item>
       <title>01/07/2027 • 7:00 PM ET — College Basketball — Chattanooga Mocs vs UNC Greensboro Spartans</title>
       <description>Date: 01/07/2027 | Time: 7:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: UNC Greensboro Spartans at Chattanooga Mocs | Venue: McKenzie Arena</description>
       <pubDate>Thu, 07 Jan 2027 19:00:00 -0500</pubDate>
@@ -1289,12 +1295,6 @@
       <description>Date: 01/07/2027 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: Coastal Carolina Chanticleers at Southern Miss Golden Eagles | Venue: Reed Green Coliseum</description>
       <pubDate>Thu, 07 Jan 2027 20:00:00 -0500</pubDate>
       <guid isPermaLink="false">401911973</guid>
-    </item>
-    <item>
-      <title>01/07/2027 • 8:00 PM ET — College Basketball — Arkansas State Red Wolves vs App State Mountaineers</title>
-      <description>Date: 01/07/2027 | Time: 8:00 PM ET | Status: Scheduled | Sport: College Basketball | Event: App State Mountaineers at Arkansas State Red Wolves | Venue: First National Bank Arena</description>
-      <pubDate>Thu, 07 Jan 2027 20:00:00 -0500</pubDate>
-      <guid isPermaLink="false">401911972</guid>
     </item>
     <item>
       <title>01/07/2027 • 8:00 PM ET — College Basketball — Kansas City Roos vs South Dakota State Jackrabbits</title>
